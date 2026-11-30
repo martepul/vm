@@ -9,55 +9,64 @@
      "n": 1,
      "title": "Jehová pastorea a sus ovejas",
      "mins": 10,
-     "detail": ""
+     "detail": "",
+     "section": "tesoros"
     },
     {
      "n": 2,
      "title": "Busquemos perlas escondidas",
      "mins": 10,
-     "detail": ""
+     "detail": "",
+     "section": "tesoros"
     },
     {
      "n": 3,
      "title": "Lectura de la Biblia",
      "mins": 4,
-     "detail": "Eze 34:1-10 (th lección 5)."
+     "detail": "Eze 34:1-10 (th lección 5).",
+     "section": "tesoros"
     },
     {
      "n": 4,
      "title": "Hagamos discípulos",
      "mins": 2,
-     "detail": "Discurso a cargo del presidente de la reunión. Repasa brevemente Una obra de amor lección 11 punto 5."
+     "detail": "Discurso a cargo del presidente de la reunión. Repasa brevemente Una obra de amor lección 11 punto 5.",
+     "section": "maestros"
     },
     {
      "n": 5,
      "title": "Hagamos discípulos",
      "mins": 4,
-     "detail": "lff lección 46 puntos 1, 2. Escenifica cómo no aplicar Una obra de amor lección 11 punto 5."
+     "detail": "lff lección 46 puntos 1, 2. Escenifica cómo no aplicar Una obra de amor lección 11 punto 5.",
+     "section": "maestros"
     },
     {
      "n": 6,
      "title": "Hagamos discípulos",
      "mins": 3,
-     "detail": "lff lección 46 puntos 1, 2 (lmd lección 11 punto 5)."
+     "detail": "lff lección 46 puntos 1, 2 (lmd lección 11 punto 5).",
+     "section": "maestros"
     },
     {
      "n": 7,
      "title": "Hagamos discípulos",
      "mins": 3,
-     "detail": "lff lección 41 introducción y punto 1 (lmd lección 11 punto 5)."
+     "detail": "lff lección 41 introducción y punto 1 (lmd lección 11 punto 5).",
+     "section": "maestros"
     },
     {
      "n": 8,
      "title": "Necesidades de la congregación",
      "mins": 15,
-     "detail": ""
+     "detail": "",
+     "section": "vida"
     },
     {
      "n": 9,
      "title": "Estudio bíblico de la congregación",
      "mins": 30,
-     "detail": "wcg cap. 32."
+     "detail": "wcg cap. 32.",
+     "section": "vida"
     }
    ],
    "intro_song": 4,
@@ -72,49 +81,57 @@
      "n": 1,
      "title": "Lo hizo para santificar su nombre",
      "mins": 10,
-     "detail": ""
+     "detail": "",
+     "section": "tesoros"
     },
     {
      "n": 2,
      "title": "Busquemos perlas escondidas",
      "mins": 10,
-     "detail": ""
+     "detail": "",
+     "section": "tesoros"
     },
     {
      "n": 3,
      "title": "Lectura de la Biblia",
      "mins": 4,
-     "detail": "Eze 36:1-11 (th lección 2)."
+     "detail": "Eze 36:1-11 (th lección 2).",
+     "section": "tesoros"
     },
     {
      "n": 4,
      "title": "Empecemos conversaciones",
      "mins": 3,
-     "detail": "PREDICACIÓN INFORMAL. Empieza una conversación amigable que termina antes de que puedas predicar (lmd lección 2 punto 4)."
+     "detail": "PREDICACIÓN INFORMAL. Empieza una conversación amigable que termina antes de que puedas predicar (lmd lección 2 punto 4).",
+     "section": "maestros"
     },
     {
      "n": 5,
      "title": "¿Qué dirías?",
      "mins": 5,
-     "detail": "Análisis con el auditorio. DE CASA EN CASA. Repasa brevemente Una obra de amor lección 1 punto 4. Menciona la imagen y luego pregunta:"
+     "detail": "Análisis con el auditorio. DE CASA EN CASA. Repasa brevemente Una obra de amor lección 1 punto 4. Menciona la imagen y luego pregunta:",
+     "section": "maestros"
     },
     {
      "n": 6,
      "title": "Discurso",
      "mins": 5,
-     "detail": "lmd apéndice A punto 24. Título: Dios no es el culpable de nuestro sufrimiento (th lección 20)."
+     "detail": "lmd apéndice A punto 24. Título: Dios no es el culpable de nuestro sufrimiento (th lección 20).",
+     "section": "maestros"
     },
     {
      "n": 7,
      "title": "Le damos gloria al nombre de Dios",
      "mins": 15,
-     "detail": "Análisis con el auditorio."
+     "detail": "Análisis con el auditorio.",
+     "section": "vida"
     },
     {
      "n": 8,
      "title": "Estudio bíblico de la congregación",
      "mins": 30,
-     "detail": "wcg cap. 33."
+     "detail": "wcg cap. 33.",
+     "section": "vida"
     }
    ],
    "intro_song": 148,
@@ -129,49 +146,57 @@
      "n": 1,
      "title": "Dos palos que llegarían a ser uno",
      "mins": 10,
-     "detail": ""
+     "detail": "",
+     "section": "tesoros"
     },
     {
      "n": 2,
      "title": "Busquemos perlas escondidas",
      "mins": 10,
-     "detail": ""
+     "detail": "",
+     "section": "tesoros"
     },
     {
      "n": 3,
      "title": "Lectura de la Biblia",
      "mins": 4,
-     "detail": "Eze 37:1-10 (th lección 2)."
+     "detail": "Eze 37:1-10 (th lección 2).",
+     "section": "tesoros"
     },
     {
      "n": 4,
      "title": "Empecemos conversaciones",
      "mins": 4,
-     "detail": "DE CASA EN CASA. Ofrécele un curso bíblico de forma directa a alguien que muestra interés (lmd lección 1 punto 3)."
+     "detail": "DE CASA EN CASA. Ofrécele un curso bíblico de forma directa a alguien que muestra interés (lmd lección 1 punto 3).",
+     "section": "maestros"
     },
     {
      "n": 5,
      "title": "Empecemos conversaciones",
      "mins": 3,
-     "detail": "DE CASA EN CASA. Enseña una verdad bíblica. Si quieres, puedes utilizar una de las que aparecen en el apéndice A del folleto Una obra de amor (lmd lección 2 punto 5)."
+     "detail": "DE CASA EN CASA. Enseña una verdad bíblica. Si quieres, puedes utilizar una de las que aparecen en el apéndice A del folleto Una obra de amor (lmd lección 2 punto 5).",
+     "section": "maestros"
     },
     {
      "n": 6,
      "title": "Expliquemos nuestras creencias",
      "mins": 5,
-     "detail": "Discurso. ijwbv artículo 32. Título: ¿Qué significa Juan 15:13? (th lección 13)."
+     "detail": "Discurso. ijwbv artículo 32. Título: ¿Qué significa Juan 15:13? (th lección 13).",
+     "section": "maestros"
     },
     {
      "n": 7,
      "title": "El Cuerpo Gobernante promueve la unidad (parte 2)",
      "mins": 15,
-     "detail": "Análisis con el auditorio."
+     "detail": "Análisis con el auditorio.",
+     "section": "vida"
     },
     {
      "n": 8,
      "title": "Estudio bíblico de la congregación",
      "mins": 30,
-     "detail": "wcg cap. 34."
+     "detail": "wcg cap. 34.",
+     "section": "vida"
     }
    ],
    "intro_song": 113,
@@ -186,55 +211,64 @@
      "n": 1,
      "title": "Cuando Gog ataque, Jehová no se quedará de brazos cruzados",
      "mins": 10,
-     "detail": ""
+     "detail": "",
+     "section": "tesoros"
     },
     {
      "n": 2,
      "title": "Busquemos perlas escondidas",
      "mins": 10,
-     "detail": ""
+     "detail": "",
+     "section": "tesoros"
     },
     {
      "n": 3,
      "title": "Lectura de la Biblia",
      "mins": 4,
-     "detail": "Eze 38:1-12 (th lección 5)."
+     "detail": "Eze 38:1-12 (th lección 5).",
+     "section": "tesoros"
     },
     {
      "n": 4,
      "title": "Hagamos discípulos",
      "mins": 2,
-     "detail": "Discurso a cargo del presidente de la reunión. Repasa brevemente Una obra de amor lección 12 punto 3."
+     "detail": "Discurso a cargo del presidente de la reunión. Repasa brevemente Una obra de amor lección 12 punto 3.",
+     "section": "maestros"
     },
     {
      "n": 5,
      "title": "Hagamos discípulos",
      "mins": 2,
-     "detail": "lff lección 22 resumen, repaso y “Propóngase esto”. Escenifica cómo no aplicar Una obra de amor lección 12 punto 3."
+     "detail": "lff lección 22 resumen, repaso y “Propóngase esto”. Escenifica cómo no aplicar Una obra de amor lección 12 punto 3.",
+     "section": "maestros"
     },
     {
      "n": 6,
      "title": "Hagamos discípulos",
      "mins": 4,
-     "detail": "lff lección 22 resumen, repaso y “Propóngase esto” (lmd lección 12 punto 3)."
+     "detail": "lff lección 22 resumen, repaso y “Propóngase esto” (lmd lección 12 punto 3).",
+     "section": "maestros"
     },
     {
      "n": 7,
      "title": "Hagamos discípulos",
      "mins": 4,
-     "detail": "lff lección 24 resumen, repaso y “Propóngase esto” (lmd lección 12 punto 3)."
+     "detail": "lff lección 24 resumen, repaso y “Propóngase esto” (lmd lección 12 punto 3).",
+     "section": "maestros"
     },
     {
      "n": 8,
      "title": "¿Tienes presente a los ángeles cuando predicas?",
      "mins": 15,
-     "detail": "Análisis con el auditorio."
+     "detail": "Análisis con el auditorio.",
+     "section": "vida"
     },
     {
      "n": 9,
      "title": "Estudio bíblico de la congregación",
      "mins": 30,
-     "detail": "wcg cap. 35."
+     "detail": "wcg cap. 35.",
+     "section": "vida"
     }
    ],
    "intro_song": 12,

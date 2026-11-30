@@ -9,49 +9,57 @@
      "n": 1,
      "title": "“Actué por causa de mi nombre”",
      "mins": 10,
-     "detail": ""
+     "detail": "",
+     "section": "tesoros"
     },
     {
      "n": 2,
      "title": "Busquemos perlas escondidas",
      "mins": 10,
-     "detail": ""
+     "detail": "",
+     "section": "tesoros"
     },
     {
      "n": 3,
      "title": "Lectura de la Biblia",
      "mins": 4,
-     "detail": "Eze 20:1-10 (th lección 11)."
+     "detail": "Eze 20:1-10 (th lección 11).",
+     "section": "tesoros"
     },
     {
      "n": 4,
      "title": "¿Qué dirías?",
      "mins": 5,
-     "detail": "Análisis con el auditorio. DE CASA EN CASA. Repasa brevemente Una obra de amor lección 2 punto 3. Menciona la imagen y luego pregunta:"
+     "detail": "Análisis con el auditorio. DE CASA EN CASA. Repasa brevemente Una obra de amor lección 2 punto 3. Menciona la imagen y luego pregunta:",
+     "section": "maestros"
     },
     {
      "n": 5,
      "title": "Hagamos revisitas",
      "mins": 2,
-     "detail": "DE CASA EN CASA. Invita a la persona a una reunión (lmd lección 9 punto 5)."
+     "detail": "DE CASA EN CASA. Invita a la persona a una reunión (lmd lección 9 punto 5).",
+     "section": "maestros"
     },
     {
      "n": 6,
      "title": "Discurso",
      "mins": 5,
-     "detail": "lmd apéndice A punto 23. Título: El Reino de Dios es la única solución a los problemas de la humanidad (th lección 18)."
+     "detail": "lmd apéndice A punto 23. Título: El Reino de Dios es la única solución a los problemas de la humanidad (th lección 18).",
+     "section": "maestros"
     },
     {
      "n": 7,
      "title": "Cómo mantener el entusiasmo en la predicación",
      "mins": 15,
-     "detail": "Análisis con el auditorio."
+     "detail": "Análisis con el auditorio.",
+     "section": "vida"
     },
     {
      "n": 8,
      "title": "Estudio bíblico de la congregación",
      "mins": 30,
-     "detail": "wcg cap. 24."
+     "detail": "wcg cap. 24.",
+     "section": "vida"
     }
    ],
    "intro_song": 11,
@@ -66,49 +74,57 @@
      "n": 1,
      "title": "Mantente moralmente limpio en un mundo moralmente sucio",
      "mins": 10,
-     "detail": ""
+     "detail": "",
+     "section": "tesoros"
     },
     {
      "n": 2,
      "title": "Busquemos perlas escondidas",
      "mins": 10,
-     "detail": ""
+     "detail": "",
+     "section": "tesoros"
     },
     {
      "n": 3,
      "title": "Lectura de la Biblia",
      "mins": 4,
-     "detail": "Eze 22:1-12 (th lección 5)."
+     "detail": "Eze 22:1-12 (th lección 5).",
+     "section": "tesoros"
     },
     {
      "n": 4,
      "title": "Empecemos conversaciones",
      "mins": 3,
-     "detail": "PREDICACIÓN PÚBLICA. (lmd lección 4 punto 5)."
+     "detail": "PREDICACIÓN PÚBLICA. (lmd lección 4 punto 5).",
+     "section": "maestros"
     },
     {
      "n": 5,
      "title": "Hagamos revisitas",
      "mins": 4,
-     "detail": "DE CASA EN CASA. (lmd lección 8 punto 3)."
+     "detail": "DE CASA EN CASA. (lmd lección 8 punto 3).",
+     "section": "maestros"
     },
     {
      "n": 6,
      "title": "Expliquemos nuestras creencias",
      "mins": 5,
-     "detail": "Escenificación. ijwhf artículo 34. Tema: ¿Deberíamos vivir juntos antes de casarnos? (th lección 12)."
+     "detail": "Escenificación. ijwhf artículo 34. Tema: ¿Deberíamos vivir juntos antes de casarnos? (th lección 12).",
+     "section": "maestros"
     },
     {
      "n": 7,
      "title": "Que nada te impida servirle a Jehová con una conciencia limpia",
      "mins": 15,
-     "detail": "Análisis con el auditorio."
+     "detail": "Análisis con el auditorio.",
+     "section": "vida"
     },
     {
      "n": 8,
      "title": "Estudio bíblico de la congregación",
      "mins": 30,
-     "detail": "wcg cap. 25."
+     "detail": "wcg cap. 25.",
+     "section": "vida"
     }
    ],
    "intro_song": 122,
@@ -123,49 +139,57 @@
      "n": 1,
      "title": "¿Qué aprendemos de la historia de Oholá y Oholibá?",
      "mins": 10,
-     "detail": ""
+     "detail": "",
+     "section": "tesoros"
     },
     {
      "n": 2,
      "title": "Busquemos perlas escondidas",
      "mins": 10,
-     "detail": ""
+     "detail": "",
+     "section": "tesoros"
     },
     {
      "n": 3,
      "title": "Lectura de la Biblia",
      "mins": 4,
-     "detail": "Eze 23:36-45 (th lección 2)."
+     "detail": "Eze 23:36-45 (th lección 2).",
+     "section": "tesoros"
     },
     {
      "n": 4,
      "title": "Empecemos conversaciones",
      "mins": 3,
-     "detail": "DE CASA EN CASA. Use un tratado para empezar una conversación (lmd lección 1 punto 5)."
+     "detail": "DE CASA EN CASA. Use un tratado para empezar una conversación (lmd lección 1 punto 5).",
+     "section": "maestros"
     },
     {
      "n": 5,
      "title": "Hagamos revisitas",
      "mins": 4,
-     "detail": "PREDICACIÓN INFORMAL. La vez pasada la persona mencionó que había perdido su empleo (lmd lección 9 punto 5)."
+     "detail": "PREDICACIÓN INFORMAL. La vez pasada la persona mencionó que había perdido su empleo (lmd lección 9 punto 5).",
+     "section": "maestros"
     },
     {
      "n": 6,
      "title": "Discurso",
      "mins": 5,
-     "detail": "mrt artículo 49. Título: ¿Qué dice la Biblia sobre la veneración de imágenes? (th lección 9)."
+     "detail": "mrt artículo 49. Título: ¿Qué dice la Biblia sobre la veneración de imágenes? (th lección 9).",
+     "section": "maestros"
     },
     {
      "n": 7,
      "title": "Informe de servicio anual",
      "mins": 15,
-     "detail": "Análisis con el auditorio."
+     "detail": "Análisis con el auditorio.",
+     "section": "vida"
     },
     {
      "n": 8,
      "title": "Estudio bíblico de la congregación",
      "mins": 30,
-     "detail": "wcg cap. 26."
+     "detail": "wcg cap. 26.",
+     "section": "vida"
     }
    ],
    "intro_song": 49,
@@ -180,61 +204,71 @@
      "n": 1,
      "title": "Aprendamos de cómo los israelitas trataron a otras naciones",
      "mins": 10,
-     "detail": ""
+     "detail": "",
+     "section": "tesoros"
     },
     {
      "n": 2,
      "title": "Busquemos perlas escondidas",
      "mins": 10,
-     "detail": ""
+     "detail": "",
+     "section": "tesoros"
     },
     {
      "n": 3,
      "title": "Lectura de la Biblia",
      "mins": 4,
-     "detail": "Eze 25:1-11 (th lección 5)."
+     "detail": "Eze 25:1-11 (th lección 5).",
+     "section": "tesoros"
     },
     {
      "n": 4,
      "title": "Hagamos discípulos",
      "mins": 2,
-     "detail": "Discurso a cargo del presidente de la reunión. Repasa brevemente Una obra de amor lección 11 punto 4."
+     "detail": "Discurso a cargo del presidente de la reunión. Repasa brevemente Una obra de amor lección 11 punto 4.",
+     "section": "maestros"
     },
     {
      "n": 5,
      "title": "Hagamos discípulos",
      "mins": 3,
-     "detail": "lff lección 30 introducción. Escenifica cómo no aplicar Una obra de amor lección 11 punto 4."
+     "detail": "lff lección 30 introducción. Escenifica cómo no aplicar Una obra de amor lección 11 punto 4.",
+     "section": "maestros"
     },
     {
      "n": 6,
      "title": "Hagamos discípulos",
      "mins": 3,
-     "detail": "lff lección 30 introducción (lmd lección 11 punto 4)."
+     "detail": "lff lección 30 introducción (lmd lección 11 punto 4).",
+     "section": "maestros"
     },
     {
      "n": 7,
      "title": "Hagamos discípulos",
      "mins": 4,
-     "detail": "lff lección 19 introducción (lmd lección 11 punto 4)."
+     "detail": "lff lección 19 introducción (lmd lección 11 punto 4).",
+     "section": "maestros"
     },
     {
      "n": 8,
      "title": "Necesidades de la congregación",
      "mins": 10,
-     "detail": ""
+     "detail": "",
+     "section": "vida"
     },
     {
      "n": 9,
      "title": "El sábado 27 de febrero comienza la campaña de la Conmemoración",
      "mins": 5,
-     "detail": "Discurso a cargo del superintendente de servicio. Explica los planes de la congregación para la campaña, el discurso especial y la Conmemoración. Anima a todos a predicar más durante marzo y abril. Los publicadores tienen la opción de hacer el precursorado auxiliar de 15 horas."
+     "detail": "Discurso a cargo del superintendente de servicio. Explica los planes de la congregación para la campaña, el discurso especial y la Conmemoración. Anima a todos a predicar más durante marzo y abril. Los publicadores tienen la opción de hacer el precursorado auxiliar de 15 horas.",
+     "section": "vida"
     },
     {
      "n": 10,
      "title": "Estudio bíblico de la congregación",
      "mins": 30,
-     "detail": "wcg cap. 27."
+     "detail": "wcg cap. 27.",
+     "section": "vida"
     }
    ],
    "intro_song": 107,
