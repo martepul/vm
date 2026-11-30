@@ -4,6 +4,7 @@ import re, sys, json, time, datetime as dt, pathlib, requests
 from bs4 import BeautifulSoup
 B = "https://wol.jw.org"; H = {"User-Agent": "Mozilla/5.0 (uso personal, hoja Vida y Ministerio)"}
 SECC = ("TESOROS", "SEAMOS", "NUESTRA VIDA")
+SECCIONES = (("tesoros", "TESOROS"), ("maestros", "SEAMOS"), ("vida", "NUESTRA VIDA"))
 def get(u):
     r = requests.get(u, headers=H, timeout=30); r.raise_for_status(); time.sleep(1.5)
     return BeautifulSoup(r.text, "html.parser")
@@ -21,17 +22,23 @@ def doc_url(d):
     return B + a["href"] if a and a["href"].startswith("/") else (a["href"] if a else None)
 def parse(url):
     s = get(url); art = s.select_one("#article") or s
-    w = {"label": "", "reading": "", "items": []}; cur = None
+    w = {"label": "", "reading": "", "items": []}; cur = None; section = None
     for e in art.find_all(["h1", "h2", "h3", "p"]):
         t = clean(e.get_text())
         if not t: continue
         if e.name == "h1": w["label"] = t.upper()
-        elif e.name == "h2":
-            if not t.upper().startswith(SECC) and not w["reading"]: w["reading"] = t.upper()
-        elif e.name == "h3":
-            cur = None
-            if m := re.match(r"(\d+)\.\s*(.*)$", t):
-                cur = {"n": int(m[1]), "title": m[2], "mins": None, "detail": ""}; w["items"].append(cur)
+        elif e.name in ("h2", "h3"):
+            heading = t.upper()
+            section_heading = next((key for key, marker in SECCIONES if heading.startswith(marker)), None)
+            if section_heading:
+                section = section_heading; cur = None
+                continue
+            if e.name == "h2":
+                if not heading.startswith(SECC) and not w["reading"]: w["reading"] = heading
+            else:
+                cur = None
+                if m := re.match(r"(\d+)\.\s*(.*)$", t):
+                    cur = {"n": int(m[1]), "title": m[2], "mins": None, "detail": "", "section": section}; w["items"].append(cur)
         elif cur and cur["mins"] is None and (m := re.match(r"\((\d+) mins?\.\)\s*(.*)$", t)):
             cur["mins"], cur["detail"] = int(m[1]), m[2]
     txt = clean(art.get_text(" "))

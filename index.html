@@ -53,19 +53,30 @@ const inp=k=>`<td class="v"><input data-k="${k}" value="${esc(store.get(k))}"></
 const lbl=(c,t,cls="")=>`<td colspan="${c}" class="l ${cls}">${t}</td>`;
 const band=(t,n)=>`<tr><td colspan="12" class="band b${n}">${t}</td></tr>`;
 const cols=[4.4,2.4,6.9,9.9,4.7,6.9,9.6,7,5.2,12.9,11.5,18.5];
+function gruposAsignaciones(w){
+  const items=Array.isArray(w.items)?w.items:[];
+  const grupos={tesoros:[],maestros:[],vida:[]};
+  const inicioVida=Math.max(3,items.length-2);
+  items.forEach((item,i)=>{
+    const section=["tesoros","maestros","vida"].includes(item.section)?item.section:
+      i<3?"tesoros":i<inicioVida?"maestros":"vida";
+    grupos[section].push(item);
+  });
+  return grupos;
+}
 function week(w,i){
-  const p=`vm:${ym}:${i}:`, it=n=>w.items.find(x=>x.n===n);
+  const p=`vm:${ym}:${i}:`, grupos=gruposAsignaciones(w);
   const txt=x=>x?esc(`${x.n}. ${x.title} (${x.mins} mins.) ${x.detail}`):"";
   const L=/\d{4}.*\d{4}/.test(w.label)?w.label.replace(/\s*[–—-]\s*/," A "):w.label;
   let h=`<tbody><tr><td colspan="10" class="wk">SEMANA: ${esc(L)} | LECTURA SEMANAL DE LA BIBLIA: ${esc(w.reading)}</td>${lbl(1,"Presidente:")}${inp(p+"pres")}</tr>`;
   h+=`<tr><td colspan="7" class="t">● Canción ${w.intro_song??""} y oración | Palabras de introducción (1 min.)</td><td colspan="3"></td>${lbl(1,"Oración:")}${inp(p+"or1")}</tr>`;
   h+=band("TESOROS DE LA BIBLIA",1);
-  for(const n of [1,2,3])h+=`<tr><td colspan="10" class="t">${txt(it(n))}</td>${lbl(1,n==3?"Estudiante:":"Conductor:")}${inp(p+"n"+n)}</tr>`;
+  grupos.tesoros.forEach((item,index)=>h+=`<tr><td colspan="10" class="t">${txt(item)}</td>${lbl(1,index===grupos.tesoros.length-1?"Estudiante:":"Conductor:")}${inp(p+"n"+item.n)}</tr>`);
   h+=band("SEAMOS MEJORES MAESTROS",2);
-  for(const n of [4,5,6])h+=`<tr><td colspan="9" class="t">${txt(it(n))}</td>${lbl(2,"Estudiante/Ayudante:","c")}${inp(p+"n"+n)}</tr>`;
+  grupos.maestros.forEach(item=>h+=`<tr><td colspan="9" class="t">${txt(item)}</td>${lbl(2,"Estudiante/Ayudante:","c")}${inp(p+"n"+item.n)}</tr>`);
   h+=band("NUESTRA VIDA CRISTIANA",3);
   h+=`<tr><td colspan="11" class="t song">● Canción ${w.living_song??""}</td><td></td></tr>`;
-  for(const n of [7,8])h+=`<tr><td colspan="9" class="t">${txt(it(n))}</td>${lbl(2,"Conductor:","c")}${inp(p+"n"+n)}</tr>`;
+  grupos.vida.forEach(item=>h+=`<tr><td colspan="9" class="t">${txt(item)}</td>${lbl(2,"Conductor:","c")}${inp(p+"n"+item.n)}</tr>`);
   h+=`<tr><td colspan="9" class="t">● Palabras de conclusión (3 min.)</td><td colspan="2"></td><td></td></tr>`;
   h+=`<tr><td colspan="9" class="t song2">● Canción ${w.closing_song??""} y oración</td>${lbl(2,"Oración:","c")}${inp(p+"or2")}</tr>`;
   return h+`<tr class="sp"><td colspan="12"></td></tr></tbody>`;
@@ -134,18 +145,18 @@ async function xlsx(){
   put(1,4,store.get("vm:cong")||"Congregación: "+CONG,{font:"Arial",size:9,h:"center"});
   put(5,12,"Programa para la reunión de entre semana",{font:"Arial",size:12,h:"center"});end();
   cur.weeks.forEach((w,i)=>{
-    const p=`vm:${ym}:${i}:`,it=n=>w.items.find(x=>x.n===n),v=k=>put(12,12,store.get(p+k),{h:"center"});
-    const txt=n=>{const x=it(n);return x?`${x.n}. ${x.title} (${x.mins} mins.) ${x.detail}`:""};
+    const p=`vm:${ym}:${i}:`,grupos=gruposAsignaciones(w),v=k=>put(12,12,store.get(p+k),{h:"center"});
+    const txt=x=>`${x.n}. ${x.title} (${x.mins} mins.) ${x.detail}`;
     const L=/\d{4}.*\d{4}/.test(w.label)?w.label.replace(/\s*[–—-]\s*/," A "):w.label;
     put(1,10,`SEMANA: ${L} | LECTURA SEMANAL DE LA BIBLIA: ${w.reading}`,{fill:"2E75B6",color:"FFFFFF"});lab(11,11,"Presidente:");v("pres");end();
     put(1,7,`● Canción ${w.intro_song??""} y oración | Palabras de introducción (1 min.)`);put(8,10,"");lab(11,11,"Oración:");v("or1");end();
     band("TESOROS DE LA BIBLIA","575A5D");
-    for(const n of [1,2,3]){put(1,10,txt(n));lab(11,11,n==3?"Estudiante:":"Conductor:");v("n"+n);end()}
+    grupos.tesoros.forEach((item,index)=>{put(1,10,txt(item));lab(11,11,index===grupos.tesoros.length-1?"Estudiante:":"Conductor:");v("n"+item.n);end()});
     band("SEAMOS MEJORES MAESTROS","BE8900");
-    for(const n of [4,5,6]){put(1,9,txt(n));lab(10,11,"Estudiante/Ayudante:","center");v("n"+n);end()}
+    grupos.maestros.forEach(item=>{put(1,9,txt(item));lab(10,11,"Estudiante/Ayudante:","center");v("n"+item.n);end()});
     band("NUESTRA VIDA CRISTIANA","7E0024");
     put(1,11,`● Canción ${w.living_song??""}`,{color:"820000"});put(12,12,"");end();
-    for(const n of [7,8]){put(1,9,txt(n));lab(10,11,"Conductor:","center");v("n"+n);end()}
+    grupos.vida.forEach(item=>{put(1,9,txt(item));lab(10,11,"Conductor:","center");v("n"+item.n);end()});
     put(1,9,"● Palabras de conclusión (3 min.)");put(10,11,"");put(12,12,"");end();
     put(1,9,`● Canción ${w.closing_song??""} y oración`,{color:"7E0024"});lab(10,11,"Oración:","center");v("or2");end();
     r++;
